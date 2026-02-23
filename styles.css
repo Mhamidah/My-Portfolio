@@ -1,0 +1,294 @@
+/* ================= GLOBAL STYLES ================= */
+* {
+    margin: 0;       /* Remove default spacing */
+    padding: 0;      /* Remove default spacing */
+    box-sizing: content-box; /* Makes layout predictable */
+    font-family: Arial, sans-serif; /* Clean, professional font */
+}
+
+/*my portfolio*/
+.main-title  {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+    }
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 90px;
+    line-height: 1.6;  /* Easy-to-read spacing between lines */
+    color: purple;        /* Dark text for readability */
+    background-color: rgba(20, 216, 79, 0.6); /* Light background for minimal look */
+}
+
+/* ================= NAVIGATION / HERO ================= */
+.navbar {
+    display: flex;         /* Align items horizontally */
+    justify-content: space-between; /* Logo left, menu right */
+    align-items: center;   /* Vertical alignment */
+    padding: 20px 200px;
+    background-color:aqua;
+    box-shadow: 0 200px 500px rgba(20, 218, 142, 0.1); /* Slight shadow for depth */
+}
+
+.nav-links {
+    list-style: none;      /* Remove bullets */
+    display: flex;         /* Horizontal menu */
+    justify-content: center;
+    margin-bottom: 0px;
+    gap: 60px;             /* Space between links */
+}
+
+.nav-links a {
+    text-decoration: none; /* Remove underline */
+    color: #333;
+    font-weight: bold;
+    font-size: 19px;
+    transition: color 0.3s; /* Smooth hover effect */
+}
+
+.nav-links a:hover {
+    color: #007BFF;       /* Highlight on hover */
+}
+
+/* ================= HERO CONTENT ================= */
+.hero {
+    display: flex;
+    margin-top: 10px;
+    flex-direction: column;  /* Stack content vertically */
+    align-items: center ;     /* Center horizontally */
+    justify-content: center; /* Center vertically */
+    text-align: center;
+    gap: 10px;      /* Align text to center */
+    padding: 20px 7px;     /* Space around content */
+    background-color: aquamarine; /* Soft blue for hero background */
+}
+
+.hero img {
+    width: 200px;      /* Profile picture size */
+    height: 200px;
+    border-radius: 50%; /* Circular profile picture */
+    margin-bottom: 5px;
+    text-align: left;
+    object-fit: cover;
+}
+
+.hero h4 {
+    font-size: 1.5rem;
+    margin: 0px;
+    font-size: 28px;
+}
+
+.hero .role {
+    font-size: 16px;
+    color:  #555;
+    margin: 10px 0 0;
+    text-align: center;
+}
+
+.hero .tagline {
+    max-width: 650px; /* Prevent text from stretching too wide */
+    margin-bottom: 20px;
+}
+
+.hero .btn {
+    padding: 10px 25px;
+    background-color: orange;
+    color: rosybrown;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.hero .btn:hover  {
+    background-color: darkgreen;
+}
+
+/* ================= dark mode ================= */
+.dark-mode {
+    background-color: grey;
+    color: plum;
+}
+
+.dark-mode a {
+    color: #90caf9;
+}
+
+/* ================= SECTIONS ================= */
+section {
+    padding: 30px 10px;   /* Space above and below each section */
+    max-width: 1000px;    /* Limit width for readability */
+    margin: 10%;        /* Center sections */
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* ================= SKILLS ================= */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;      /* Wrap to next line if screen too small */
+    gap: 30px;
+    justify-content: center; /* Center skills */
+    
+}
+
+.skills-container span {
+    padding: 10px 20px;
+    background-color:goldenrod;
+    color: #fff;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 50px;
+    box-shadow: 10px 20px 15px rgba(0,0,0,0.1);
+}
+
+/* ================= PROJECTS ================= */
+.project {
+    background-color:none ;
+    padding: 20px;
+    border-radius: 40px;
+    margin-bottom: 50px;
+    box-shadow: 10px 20px 15px rgba(0,0,0,0.1);
+}
+
+.project img {
+    width: 50%;
+    max-height: 200px;
+    object-fit: cover; /* Prevent image distortion */
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.project a {
+    background-color:aquamarine;
+    padding: 20px;
+    border-radius: 40px;
+    margin-bottom: 50px;
+    box-shadow: 10px 20px 15px rgba(0,0,0,0.1);
+    text-decoration: dotted;
+    color: #007BFF;
+    font-weight: bold;
+}
+
+/* ================= CONTACT FORM ================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: aquamarine;
+    font-size: 1rem;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: aquamarine;
+    color: #555;
+    border-top: 1px solid green;
+}
+
+/* ================= MEDIA QUERIES (RESPONSIVE) ================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .skills-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    }
+    /* Tablets */
+@media (max-width: 768px) {
+    header, footer, section {
+        padding: 40px 15px;
+    }
+
+    button, input, textarea {
+        width: 100%;
+        font-size: 0.95rem;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    button, input, textarea {
+        font-size: 0.9rem;
+    }
+}
+
+/* Inputs & Textarea */
+input, textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* Result messages (GPA / contact) */
+#gpa-result, #form-msg {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Invalid input */
+input:invalid, textarea:invalid {
+    border: 2px solid red;
+}
+
+/* Focus effect */
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid #4CAF50;
+}
+
+/* table */
+table {
+width: 70%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+th,td {
+padding: 10px;
+text-align: center;
+} 

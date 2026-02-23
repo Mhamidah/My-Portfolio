@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic page information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Frontend Developer</title>
+
+    <!-- CSS will be connected later -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ================= HERO / LANDING SECTION ================= -->
+    <header class="hero">
+        
+            <h1 class="main title">My Portfolio</h1>
+
+           <!-- dark mode button --> 
+        <button id="dark-mode-btn">dark mode </button>    
+<nav class="navbar">
+            <!-- Simple navigation menu -->
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero-content">
+            <img src="assets/images/profile.jpg" alt="My Profile Picture" width="200" >
+           <div>
+            <h4>MUTAMULIZA AMIDA</h4>
+            <p class="role">Frontend Developer <br>
+            NOT A MATTER OF GENDER.</p> <br>
+            <p class="tagline">
+                I build responsive and user-friendly web interfaces using HTML, CSS, and JavaScript.
+            </p>
+           
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+        </section>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+        <!-- ========== ABOUT ME SECTION ========== -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am a Year II student in the Department of Computer Science.
+                I am passionate about frontend development and creating clean,
+                responsive web interfaces.
+            </p>
+
+            <p>
+                My career goal is to become a professional frontend developer
+                who builds digital solutions that solve real-world problems.
+            </p>
+        </section>
+
+        <!-- ========== SKILLS SECTION ========== -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <div class="skills-container">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Git & GitHub</span>
+                <span>Bootstrap</span>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS SECTION ========== -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <p>These are little projects I have accomplished at my foundation
+                level of engineering life stackling problems of society. <br>
+            <br>  </p>
+            <article class="project">
+                <h3>simple calculator</h3>
+                <p><strong>Problem:</strong> earial students used to stranglal during exam that required calculaton.
+                to avoid such risk of failing not because you are lazy but because of over thinking
+            i developed a simple calculator that can also be used by primary students.</p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                <img src="assets/images/project1.jpg" alt="Project Screenshot" width="200" height="150">
+                <a href="#" target="_blank">View on GitHub</a>
+            </article>
+              <article class="project">
+            <h3>list APP</h3>
+                <p><strong>Problem:</strong>This has helped people to practice CRUD operations:
+                    create <br>
+                    Read <br>
+                    Update <br>
+                    delete .</p>
+                    <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                <img src="assets/images/project2.jpg" alt="Project Screenshot" width="510" height="290">
+                 <a href="#" target="_blank">View on GitHub</a>
+            </article>
+               <br>
+               <br>
+               <article class="project">
+                    <h3>QUIZ APP</h3>
+                <p><strong>Problem:</strong> This came as a funny way to learn about conditionals;
+                    loops; and scoring systems.</p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                <img src="assets/images/project3.jpg" alt="Project Screenshot" width="510" height="290">
+                <a href="#" target="_blank">View on GitHub</a>
+            </article>
+
+                
+
+            <!-- You will duplicate this article for other projects -->
+        </section>
+
+        <!-- ========== CALCULATOR SECTION ========== -->
+        <section id="calculator">
+            
+          <h2>Student GPA Calculator</h2>
+            <p>
+                This calculator helps users estimate values and summarize a student's 
+                academic performance by converting gardes into a single numerical values
+                called Grade Point Average GPA.
+            </p>
+            <p> <br> </p>
+      <form id="gpa-form">
+       <ul> <li>  <p>Enter students marks</p> </li> </ul>
+    <input type="number" id="marks" placeholder="Enter marks (0–100)">
+        <button type="submit">Calculate GPA + class</button>
+      </form>
+      <p> 
+        <br>
+     Wait Calculation coming soon...</p>
+    
+       <!-- Calculator UI will be built later -->
+            <div class="calculator-box">
+                <p id="gpa-result"></p>
+            </div>
+        </section>
+
+        <!-- ========== CV SECTION ========== -->
+        <section id="cv">
+            <h2>My Curriculum Vitae</h2>
+
+            <p>The information bellow describes me in short
+                 words, and shows little about my life background, welcome to
+                 know who am I, what I like, where I spent most of my life time. <br>
+                 <br> 
+                                   You can download or preview my CV below.</p>
+
+          <ul> <li> <a href="assets/cv/CV.pdf" download class="btn">
+                Download my Curriculum Vitae
+             </a> </li> 
+        </ul>
+
+
+    <!-- CV Preview -->
+    
+    <!-- Download Button -->
+    <div style="margin-top: 20px;">
+       
+    </div>
+
+    <!-- Optional: Text version of CV for accessibility -->
+    <div class="cv-text" style="margin-top: 20px;">
+      <ul><li>  <h3>Personal Information</h3> </ul></li>
+        <p><strong>Name:</strong> MUTAMULIZA AMIDA</p>
+        <p><strong>Mom Name:</strong> Djalia NYIRAHABINEZA</p>
+       <p><strong>Job title:</strong> Frontend Developer student</p> <br>
+        <ul><li>  <h3>Contact Information</h3> </ul></li>
+        <p><strong>Email:</strong> mutamulizahamidah@gmail.com</p>
+        <p><strong>Phone:</strong> +250 795 257 094</p>
+        <p><strong>LinkedIn/GitHub:</strong> <a href="https://github.com/Mhamidah" target="_blank">github.com/Mhamidah</a></p>
+<br>
+      <ul><li>  <h3>Education</h3> </ul></li>
+        <br>
+        <p><strong>Currently I belong to Department of Computer Science, Year II</strong> – University of INES</p>
+        <table border="1" cellpadding="10" cellspacing="0">
+            <tr>
+                <th>school/university</th>
+                <th> years attended</th>
+                <th> level</th>
+                <th>course</th>
+                <th>certificate</th>
+            </tr>
+<tr>
+<td> saint Matthew's</td>
+<td>6 years</td>
+<td>primary</td>
+<td>General course</td>
+<td>primary certificate</td>
+</tr>
+      <tr>
+<td> saint Bernadette </td>
+<td>3 years</td>
+<td>O'level</td>
+<td>General course</td>
+<td>O'level certificate</td>
+</tr>
+
+<tr>
+<td> saint peter</td>
+<td>3 years</td>
+<td>A'level</td>
+<td>Sciences</td>
+<td>A'level certificate</td>
+</tr>
+
+<tr>
+<td> INES university</td>
+<td>2 years</td>
+<td>Bacherol degree</td>
+<td>computer Science</td>
+<td>...</td>
+</tr>
+        </table> <br>
+        <ul><li><h3>Skills</h3></li></ul>
+        <h4>Speaking and communication skills</h4>
+        <h4> Technical skills</h4> <p> such as :</p>
+        <ul>
+            <li>HTML5, CSS3, JavaScript</li>
+            <li>Git & GitHub</li>
+            <li>Bootstrap, Responsive Design</li>
+        </ul>
+<br>
+       <ul><li> <h3>Career Goal</h3></li></ul>
+        <p>To become a professional frontend developer building digital solutions that solve real-world problems in Rwanda and beyond.</p>
+ <br>
+ <ul><li> <h3>Optional Sections </h3></li></ul>
+ <p><strong>Hobbies & Interests: </strong> designing new things</p>
+ <p><strong>certificate: </strong> ...</p> <br>
+ <ul><li> <h3>Languages </h3></li></ul> 
+ <table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>Language</th>
+        <th>level</th>
+</tr>
+<tr>
+    <td>English</td>
+    <td>excellent</td>
+</tr>
+<tr>
+    <td>kiswahili</td>
+    <td>excellent</td>
+</tr>
+<tr>
+    <td>kinyarwanda</td>
+    <td>excellent</td>
+</tr>
+<tr>
+    <td>Franche</td>
+    <td>Good</td>
+</tr>
+ </table> <br>
+ <ul><li> <h3>References  </h3></li></ul>
+ <p>1.  NYIRAHABINEZA Djalia <br>
+2. KAYITARE Sabih <br>
+3. Father Sailas NSENGUMUREMYI </p>
+    </div>
+        </section>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+           <ul> <li><p>Email: mutamulizahamidah@gmail.com</p></li>
+            <li><p>Phone: +250 795 257 094</p></li> </ul>
+
+            <form id="contact-form">
+                <label>
+                    Name:
+                    <input type="text" id="name" placeholder="Your name">
+                </label>
+
+                <label>
+                    Email:
+                    <input type="email" id="email" placeholder="Your email">
+                </label>
+
+                <label>
+                    Message:
+                    <textarea id="message" placeholder="Your message"></textarea>
+                </label>
+
+                <button type="submit">Send Message</button>
+                <p id="form-msg"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>&copy; 2026 MUTAMULIZA AMIDA. Strive for future.</p>
+    </footer>
+
+    <!-- JavaScript will be connected later -->
+    <script src="js/main.js"></script>
+</body>
+</html>
